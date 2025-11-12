@@ -1,0 +1,15 @@
+version: '3.9'
+
+services:
+  timer-bot:
+    build: .
+    container_name: discord-timer-bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    # Optional: healthcheck
+    healthcheck:
+      test: ["CMD-SHELL", "pgrep -f app.py || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3

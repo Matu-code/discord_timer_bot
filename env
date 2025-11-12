@@ -1,0 +1,7 @@
+# === DISCORD BOT CONFIG ===
+BOT_TOKEN=""
+BOT_PREFIX="!"
+
+# === OLLAMA CONFIG ===
+OLLAMA_MODEL="gpt-oss:120b-cloud"
+OLLAMA_URL="http://localhost:11434/api/generate"
