@@ -1,5 +1,5 @@
 # === DISCORD BOT CONFIG ===
-BOT_TOKEN=""
+BOT_TOKEN=<token>
 BOT_PREFIX="!"
 
 # === OLLAMA CONFIG ===
